@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+
+{% block title %}
+booking
+{% endblock  %}
+{% block content %}
+<h1 class='text-center'>Make An Appoiment</h1>
+<hr>
+<div class='container w-50 text-center my-5 bg-info '>
+    <form class='p-5' action="" method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <br>
+        <button  class='btn btn-primary' type="submit">Submit</button>
+        <hr>
+    </form>
+</div>
+
+
+{% endblock  %}
+
+
